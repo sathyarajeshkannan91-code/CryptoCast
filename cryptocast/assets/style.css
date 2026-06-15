@@ -1,0 +1,43 @@
+/* CryptoCast — Custom Streamlit Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+
+html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
+
+.app-header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.6rem;
+    color: #f7931a;
+    margin-bottom: 0.2rem;
+}
+.app-header .subtitle {
+    color: #7a8a9a;
+    font-size: 1rem;
+    margin-top: 0;
+}
+
+[data-testid="metric-container"] {
+    background: #0f1923;
+    border: 1px solid #1e3050;
+    border-radius: 10px;
+    padding: 1rem;
+    color: white !important;
+}
+
+.stButton > button[kind="primary"] {
+    background: #f7931a !important;
+    border: none !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+    border-radius: 8px !important;
+    color: #000 !important;
+}
+.stButton > button[kind="primary"]:hover {
+    background: #e07d0a !important;
+}
+
+section[data-testid="stSidebar"] {
+    background: #0a1220;
+    color: white;
+}
+
+.stDataFrame { border-radius: 8px; overflow: hidden; }
